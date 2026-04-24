@@ -88,8 +88,8 @@
 //                     <Shield className="text-white" size={24} />
 //                   </div>
 //                   <div>
-//                     <div className="font-semibold text-gray-900">Taxation & Corporate Compliance</div>
-//                     <div className="text-sm text-gray-600">Tax + Corporate Compliance Solutions</div>
+//                     <div className="font-semibold text-gray-900">Accounting, Taxation & Corporate Compliance</div>
+//                     <div className="text-sm text-gray-600">Accounting + Tax + Corporate Compliance Solutions</div>
 //                   </div>
 //                 </div>
 
@@ -257,8 +257,8 @@ export default function Hero({ onBookConsultation }: HeroProps) {
                     <Shield className="text-white" size={24} />
                   </div>
                   <div>
-                    <div className="font-semibold text-gray-900">Taxation & Corporate Compliance</div>
-                    <div className="text-sm text-gray-600">Tax + Corporate Compliance Solutions</div>
+                    <div className="font-semibold text-gray-900">Accounting, Taxation & Corporate Compliance</div>
+                    <div className="text-sm text-gray-600">Accounting + Tax + Corporate Compliance Solutions</div>
                   </div>
                 </div>
 

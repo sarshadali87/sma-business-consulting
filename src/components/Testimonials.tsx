@@ -142,7 +142,7 @@ export default function Testimonials() {
 
         <div className="grid sm:grid-cols-3 gap-8 mt-4">
           <div className="text-center">
-            <div className="text-5xl font-bold text-white mb-2">50+</div>
+            <div className="text-5xl font-bold text-white mb-2">30+</div>
             <div className="text-blue-200">Projects Completed</div>
           </div>
           <div className="text-center">
